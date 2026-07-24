@@ -26,7 +26,7 @@ docs/ # Documentation & visuals
 analysis/
 methodology/
 
-## 📈 Key Visualizations
+## Key Visualizations
 
 ### Interactive Dashboard
 ![Dashboard Preview](docs/dashboard_preview.png)
@@ -43,7 +43,7 @@ methodology/
 ![Parameter Failure Rates](docs/parameter_failure_rates.png)
 *Lead exceedance is the primary contributor to contamination*
 
-## 🔬 Analysis Methodology
+## Analysis Methodology
 
 ### Data Processing
 1. **Raw Data**: 300+ samples with 15 parameters including pH, EC, TDS, Hardness, Nitrate, Lead, and Temperature
@@ -59,7 +59,7 @@ methodology/
 - **Seasonal Analysis**: Monthly nitrate trend analysis
 - **Risk Assessment**: Multi-parameter contamination evaluation
 
-## 🛠️ Excel Features Demonstrated
+## Excel Features Demonstrated
 
 | Feature | Application |
 |---------|-------------|
@@ -70,7 +70,7 @@ methodology/
 | **Data Validation** | Ensured data integrity across 300+ entries |
 | **Dashboard** | Interactive summary with slicers and dynamic charts |
 
-## 📊 Detailed Findings
+## Detailed Findings
 
 ### Regional Analysis
 | Region | Contamination Rate | Safe Rate |
@@ -116,10 +116,10 @@ Based on the analysis findings:
    - `Dashboard`: Interactive summary dashboard
 3. **Enable Editing**: To interact with pivot tables and slicers
 
-## 🔗 Connect With Me
+## Connect With Me
 - **LinkedIn**: www.linkedin.com/in/huzaifa-mohsin-112598197
 
-## 📝 License
+## License
 This project is available for educational and portfolio purposes.
 
 *Last Updated: March 2026*
