@@ -1,6 +1,6 @@
 #  Water Quality Contamination Analysis (2022)
 
-data/Water_Quality_data.xlsx
+[Data](data/Water_Quality_data.xlsx)
 
 ##  Project Overview
 
@@ -21,10 +21,11 @@ A comprehensive water quality analysis project examining contamination patterns 
 
 ##  Project Structure
 water-quality-analysis-2022/
-docs/data
-docs/ # Documentation & visuals
-analysis/
-methodology/
+│
+├── analysis/               # Findings
+├── data/                   # Project dataset in excel workbook 
+├── docs/                   # Project data and visualizations
+└── methodology/            # Explanation on data processing
 
 ## Key Visualizations
 

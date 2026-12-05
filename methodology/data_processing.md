@@ -1,8 +1,8 @@
-\# Data Processing Methodology
+# Data Processing Methodology
 
 
 
-\## 📋 Overview
+## 📋 Overview
 
 
 
@@ -14,38 +14,26 @@ This document outlines the step-by-step methodology used to process, clean, and 
 
 
 
-\## 1. Raw Data Structure
+## 1. Raw Data Structure
 
 
 
-\### Original Dataset (`Water\_Quality\_Data\_Raw`)
+### Original Dataset (`Water_Quality_Data_Raw`)
 
 
 
 | Column | Description | Units |
-
-|--------|-------------|-------|
-
-| Sample\_ID | Unique identifier | - |
-
+|---|---|---|
+| Sample_ID | Unique identifier | - |
 | Date | Collection date | YYYY-MM-DD |
-
 | Region | Geographic zone | - |
-
-| Source\_Type | Water source | River/Tap Water/Groundwater |
-
+| Source_Type | Water source | River / Tap Water / Groundwater |
 | pH | Acidity/Alkalinity | - |
-
 | EC (µS/cm) | Electrical Conductivity | µS/cm |
-
 | TDS (mg/L) | Total Dissolved Solids | mg/L |
-
 | Hardness (mg/L) | Water hardness | mg/L |
-
 | Nitrate (mg/L) | Nitrate concentration | mg/L |
-
 | Lead (mg/L) | Lead concentration | mg/L |
-
 | Temperature (°C) | Water temperature | °C |
 
 
@@ -54,13 +42,12 @@ This document outlines the step-by-step methodology used to process, clean, and 
 
 
 
-\## 2. Status Classification Formulas
+## 2. Status Classification Formulas
 
-
-
-\### pH Status Formula
 
 ```excel
+
+pH Status Formula
 
 =IF(OR(pH<6.5, pH>8.5), "Unsafe", "Safe")
 
@@ -92,7 +79,7 @@ Overall Status Formula
 
 
 
-\## 3.Data Transformation
+## 3.Data Transformation
 
 Month Extraction
 
@@ -102,7 +89,7 @@ Extracts three-letter month abbreviation (Jan, Feb, etc.)
 
 
 
-\## 4. Pivot Table Configuration
+## 4. Pivot Table Configuration
 
 Overall Contamination
 
@@ -152,7 +139,7 @@ Values: Average of Nitrate
 
 
 
-\## 5.Quality Assurance
+## 5.Quality Assurance
 
 Validation Checks
 
