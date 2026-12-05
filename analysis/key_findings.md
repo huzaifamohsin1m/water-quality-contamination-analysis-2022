@@ -76,4 +76,4 @@ This analysis evaluated 300 water samples across 5 regions and 3 source types, a
 
 ---
 
-*For detailed methodology, see [Data Processing Methodology](methodology/data_processing.md)*
+*For detailed methodology, see [Data Processing Methodology](../methodology/data_processing.md)*
