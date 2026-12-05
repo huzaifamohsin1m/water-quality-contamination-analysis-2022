@@ -1,8 +1,8 @@
-\# Data Processing Methodology
+# Data Processing Methodology
 
 
 
-\## 📋 Overview
+## 📋 Overview
 
 
 
@@ -14,11 +14,11 @@ This document outlines the step-by-step methodology used to process, clean, and 
 
 
 
-\## 1. Raw Data Structure
+## 1. Raw Data Structure
 
 
 
-\### Original Dataset (`Water\_Quality\_Data\_Raw`)
+### Original Dataset (`Water\_Quality\_Data\_Raw`)
 
 
 
@@ -54,11 +54,11 @@ This document outlines the step-by-step methodology used to process, clean, and 
 
 
 
-\## 2. Status Classification Formulas
+## 2. Status Classification Formulas
 
 
 
-\### pH Status Formula
+### pH Status Formula
 
 ```excel
 
@@ -92,7 +92,7 @@ Overall Status Formula
 
 
 
-\## 3.Data Transformation
+## 3.Data Transformation
 
 Month Extraction
 
@@ -102,7 +102,7 @@ Extracts three-letter month abbreviation (Jan, Feb, etc.)
 
 
 
-\## 4. Pivot Table Configuration
+## 4. Pivot Table Configuration
 
 Overall Contamination
 
@@ -152,7 +152,7 @@ Values: Average of Nitrate
 
 
 
-\## 5.Quality Assurance
+## 5.Quality Assurance
 
 Validation Checks
 
