@@ -18,34 +18,22 @@ This document outlines the step-by-step methodology used to process, clean, and 
 
 
 
-### Original Dataset (`Water\_Quality\_Data\_Raw`)
+### Original Dataset (`Water_Quality_Data_Raw`)
 
 
 
 | Column | Description | Units |
-
-|--------|-------------|-------|
-
-| Sample\_ID | Unique identifier | - |
-
+|---|---|---|
+| Sample_ID | Unique identifier | - |
 | Date | Collection date | YYYY-MM-DD |
-
 | Region | Geographic zone | - |
-
-| Source\_Type | Water source | River/Tap Water/Groundwater |
-
+| Source_Type | Water source | River / Tap Water / Groundwater |
 | pH | Acidity/Alkalinity | - |
-
 | EC (µS/cm) | Electrical Conductivity | µS/cm |
-
 | TDS (mg/L) | Total Dissolved Solids | mg/L |
-
 | Hardness (mg/L) | Water hardness | mg/L |
-
 | Nitrate (mg/L) | Nitrate concentration | mg/L |
-
 | Lead (mg/L) | Lead concentration | mg/L |
-
 | Temperature (°C) | Water temperature | °C |
 
 
