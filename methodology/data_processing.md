@@ -45,10 +45,9 @@ This document outlines the step-by-step methodology used to process, clean, and 
 ## 2. Status Classification Formulas
 
 
-
-### pH Status Formula
-
 ```excel
+
+pH Status Formula
 
 =IF(OR(pH<6.5, pH>8.5), "Unsafe", "Safe")
 
