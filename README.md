@@ -1,6 +1,6 @@
 #  Water Quality Contamination Analysis (2022)
 
-data/Water_Quality_data.xlsx
+[Data](data/Water_Quality_data.xlsx)
 
 ##  Project Overview
 
